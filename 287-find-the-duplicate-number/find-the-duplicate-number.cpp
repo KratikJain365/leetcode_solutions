@@ -51,6 +51,6 @@ public:
             fast = nums[fast];//+1
         }
          
-        return slow;
+        return fast;
     }
 };
